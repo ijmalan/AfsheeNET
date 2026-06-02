@@ -1,0 +1,17 @@
+{
+  "name": "afsheenet-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot for Mikrotik PPPoE Management",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mikronode-ng": "^1.0.11",
+    "node-routeros": "^1.6.8",
+    "node-telegram-bot-api": "^0.67.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "github:pedroslopez/whatsapp-web.js"
+  }
+}

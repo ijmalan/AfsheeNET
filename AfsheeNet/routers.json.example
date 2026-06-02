@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Router Name Example",
+    "host": "router.host.or.ip",
+    "port": 8728,
+    "user": "router_user",
+    "password": "router_password"
+  }
+]

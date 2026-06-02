@@ -1,0 +1,7 @@
+{
+  "telegram": {
+    "token": "your_telegram_bot_token",
+    "chatId": "your_telegram_chat_id"
+  },
+  "pollingInterval": 5000
+}
